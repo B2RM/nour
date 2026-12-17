@@ -1426,5 +1426,21 @@
 {
 "domaine": "histoire",
 "sujet": "Coca-Cola"
+},
+{
+"domaine": "business",
+"sujet": "Facture"
+},
+{
+"domaine": "business",
+"sujet": "Injonction de payer"
+},
+{
+"domaine": "business",
+"sujet": "Mise en demeure"
+},
+{
+"domaine": "histoire",
+"sujet": "Dell"
 }
 ]
