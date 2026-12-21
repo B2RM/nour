@@ -1494,5 +1494,25 @@
 {
 "domaine": "business",
 "sujet": "Portage salarial"
+},
+{
+"domaine": "business",
+"sujet": "Budget prévisionnel"
+},
+{
+"domaine": "marketing",
+"sujet": "Valeur perçue"
+},
+{
+"domaine": "histoire",
+"sujet": "Lego"
+},
+{
+"domaine": "histoire",
+"sujet": "IKEA"
+},
+{
+"domaine": "marketing",
+"sujet": "Effet de rareté"
 }
 ]
