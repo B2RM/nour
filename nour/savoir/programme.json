@@ -1514,5 +1514,25 @@
 {
 "domaine": "marketing",
 "sujet": "Effet de rareté"
+},
+{
+"domaine": "marketing",
+"sujet": "Dark pattern"
+},
+{
+"domaine": "business",
+"sujet": "Utilisabilité"
+},
+{
+"domaine": "business",
+"sujet": "Ergonomie"
+},
+{
+"domaine": "histoire",
+"sujet": "Grand Bazar d'Istanbul"
+},
+{
+"domaine": "business",
+"sujet": "Amancio Ortega"
 }
 ]
