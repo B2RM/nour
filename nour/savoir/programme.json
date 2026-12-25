@@ -1542,5 +1542,25 @@
 {
 "domaine": "histoire",
 "sujet": "Berkshire Hathaway"
+},
+{
+"domaine": "business",
+"sujet": "Méthode MoSCoW"
+},
+{
+"domaine": "business",
+"sujet": "Plan de continuité d'activité"
+},
+{
+"domaine": "marketing",
+"sujet": "Vente directe"
+},
+{
+"domaine": "histoire",
+"sujet": "Tupperware"
+},
+{
+"domaine": "histoire",
+"sujet": "Michelin"
 }
 ]
