@@ -1562,5 +1562,21 @@
 {
 "domaine": "histoire",
 "sujet": "Michelin"
+},
+{
+"domaine": "marketing",
+"sujet": "Utilisabilité"
+},
+{
+"domaine": "business",
+"sujet": "Ergonomie"
+},
+{
+"domaine": "histoire",
+"sujet": "La Redoute"
+},
+{
+"domaine": "histoire",
+"sujet": "Zara (entreprise)"
 }
 ]
