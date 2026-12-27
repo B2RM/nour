@@ -1578,5 +1578,21 @@
 {
 "domaine": "histoire",
 "sujet": "Zara (entreprise)"
+},
+{
+"domaine": "business",
+"sujet": "Exportation"
+},
+{
+"domaine": "business",
+"sujet": "Douane"
+},
+{
+"domaine": "business",
+"sujet": "Taxe sur la valeur ajoutée"
+},
+{
+"domaine": "histoire",
+"sujet": "Nintendo"
 }
 ]
