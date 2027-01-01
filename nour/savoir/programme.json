@@ -1658,5 +1658,21 @@
 {
 "domaine": "histoire",
 "sujet": "Al-Idrisi"
+},
+{
+"domaine": "business",
+"sujet": "Logistique inverse"
+},
+{
+"domaine": "business",
+"sujet": "Nordstrom"
+},
+{
+"domaine": "business",
+"sujet": "Vente à distance"
+},
+{
+"domaine": "business",
+"sujet": "Gestion de la qualité"
 }
 ]
